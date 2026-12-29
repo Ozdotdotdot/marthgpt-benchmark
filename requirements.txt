@@ -1,0 +1,4 @@
+torch>=2.6,<3
+numpy>=1.26,<3
+safetensors>=0.5,<1
+ssbu-gym @ git+https://github.com/danielyx-z/ssbu-gym.git@24837f073f4d8ad1667d8bc3f725313162f7ae0d
